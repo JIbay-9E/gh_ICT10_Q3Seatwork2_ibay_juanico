@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My intrams team</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+</head>
+<body>
+    <div>
+        <h1>Intrams team checker</h1>
+        <form>
+            <h3>Are you registered?</h3>
+            <select id="registered" name="registered" required>
+                <option value="" disabled selected>yes or no</option>
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+            <br>
+            <h3>Do you have medical clearance?</h3>
+            <select id="medical" name="medical_clearance" required>
+                <option value="" disabled selected>ywes or no</option>
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+            <br>
+            <h3>Grade</h3>
+            <select id="grade" name="grade" required>
+                <option value="" disabled selected>Garde</option>
+                <option value="7" 7 id="7">7</option>
+                <option value="8" 8 id="8">8</option>
+                <option value="9" 9 id="9">9</option>
+                <option value="10" 10 id="10">10</option>
+            </select>
+            <br>
+            <h3>Section</h3>
+            <select id="section" name="section" required>
+                <option value="" disabled selected>Sectiooon...</option>
+                <option value="topaz" topaz id="topaz">Topaz</option>
+                <option value="emerald" emerald id="emerald">Emerald</option>
+                <option value="ruby" ruby id="ruby">Ruby</option>
+                <option value="saphire" saphire id="sapphire">Saphire</option>
+            </select>
+            <br>
+            <input type="button" py-click="activate_ultron_ey" value="check">
+        </form>
+    </div>
+
+    <div id="result"></div>
+    <py-script src="main.py"></py-script>
+    
+    
+</body>
+</html>
